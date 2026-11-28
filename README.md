@@ -1,12 +1,7 @@
-<img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:000000,100:a371f7&text=Ida%20Bagus%20Wibawa&fontSize=60&fontColor=FFFFFF&animation=fadeIn&fontAlignY=40&desc=Web%20Developer&descSize=22&descColor=FFFFFF&descAlignY=65" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:000000,100:a371f7&text=Ida%20Bagus%20Wibawa&fontSize=60&fontColor=FFFFFF&animation=fadeIn&fontAlignY=40&desc=Full%20Stack%20Web%20Developer&descSize=22&descColor=FFFFFF&descAlignY=65" width="100%"/>
 
-<p align="center">
-  <a href="https://komarev.com/ghpvc/?username=guswii">
-    <img src="https://komarev.com/ghpvc/?username=guswii&label=Profile%20views&color=00FFFF&style=flat-square" alt="guswii's profile views" />
-  </a>
-</p>
 
-<img src="https://i.pinimg.com/originals/48/72/59/487259006ebb768d17f7ec4497969876.gif" alt="Banner" width="100%" />
+<img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExOWZoZGNwNmJ6Yjl5MTF0cDdncWFqdDN1ajZkbW4zZnF4dG9jczgxaiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/Xx883DjTCVRoODCbcQ/giphy.gif" alt="Banner" width="100%" />
 
 ## 📌 About Me
 - I'am Ida Bagus Wibawa
